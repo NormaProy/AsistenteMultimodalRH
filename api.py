@@ -20,6 +20,13 @@ nltk.download("stopwords")
 
 nlp = spacy.load("es_core_news_sm")
 
+@app.route("/")
+def home():
+    return {
+        "status": "ok",
+        "mensaje": "Asistente Multimodal RH activo"
+    }
+
 stop_words = set(
     stopwords.words("spanish")
 )
