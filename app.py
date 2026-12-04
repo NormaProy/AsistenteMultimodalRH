@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 
 # URL de la API Flask en Render
-API_URL = "https://TU-API.onrender.com"
+API_URL = "https://asistentemultimodalrh.onrender.com"
 
 st.set_page_config(
     page_title="Asistente RH",
