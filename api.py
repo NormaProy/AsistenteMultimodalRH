@@ -16,6 +16,7 @@ from nltk.corpus import stopwords
 app = Flask(__name__)
 
 nltk.download("punkt")
+nltk.download("punkt_tab")
 nltk.download("stopwords")
 
 nlp = spacy.load("es_core_news_sm")
