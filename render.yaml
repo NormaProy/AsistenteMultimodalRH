@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: asistentemultimodalrh
+    env: python
+    buildCommand: bash build.sh
+    startCommand: python api.py
+    aptPackages:
+      - tesseract-ocr
+      - tesseract-ocr-spa
