@@ -4,6 +4,14 @@ import spacy
 import unicodedata
 import cv2
 import pytesseract
+
+try:
+    print("TESSERACT VERSION:")
+    print(pytesseract.get_tesseract_version())
+except Exception as e:
+    print("ERROR TESSERACT:")
+    print(e)
+
 import joblib
 
 from nltk.tokenize import word_tokenize
